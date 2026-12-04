@@ -556,6 +556,21 @@
     }
   </style>
 
+  <style>
+    /* フードのスライド（写真Cは文字入りなので切り取らず全体を表示） */
+    .hero .hero-slide-food { background: linear-gradient(180deg, #938d8f 0%, #a7a0a3 100%); }
+    .hero .hero-image-food {
+      object-fit: contain !important;
+      object-position: center center !important;
+      padding: 126px 0 112px;
+      box-sizing: border-box;
+    }
+    .hero .hero-content-food { bottom: 44px; }
+    @media (max-width: 768px) {
+      .hero .hero-image-food { padding: 70px 0 84px; }
+      .hero .hero-content-food { bottom: 22px; }
+    }
+  </style>
 </head>
 
 <body>
@@ -704,6 +719,13 @@
             <p class="hero-copy-en">New Arrival — Polyester Webbing</p>
             <h1 class="hero-copy-jp">毎日の散歩を彩る、<br>新しいデザインシリーズ</h1>
             <a href="#products" class="btn-primary btn-dark-gray">VIEW PRODUCTS <span class="arrow">→</span></a>
+          </div>
+        </div>
+        <!-- フード（犬用トリーツラインナップ）: 写真に文字入りのため全体表示・重ね文字なし -->
+        <div class="swiper-slide hero-slide-food">
+          <img src="images/food/hero-c.jpg" alt="White Snow Paws 犬用トリーツラインナップ" class="hero-image hero-image-food" loading="lazy">
+          <div class="hero-content hero-content-food">
+            <a href="food.html" class="btn-primary btn-dark-gray">VIEW FOOD <span class="arrow">→</span></a>
           </div>
         </div>
       </div>
@@ -1014,12 +1036,9 @@
           </div>
         </a>
 
-        <!-- フード（準備中） -->
-        <a href="#" class="category-card category-card-sub">
+        <!-- フード -->
+        <a href="food.html" class="category-card category-card-sub">
           <img src="images/food/category-a.jpg" alt="White Snow Paws 犬用おやつ" loading="lazy">
-          <div class="category-coming-soon">
-            <span>COMING SOON</span>
-          </div>
           <div class="category-card-text">
             <h3>FOOD</h3>
             <p>フード</p>
@@ -1175,7 +1194,7 @@
             <li><a href="biothane-lead.html">BioThane リード</a></li>
             <li><a href="biothane-collar.html">BioThane カラー</a></li>
             <li><a href="woodburning.html">ウッドバーニング</a></li>
-            <li><span style="color:#999;">フード（準備中）</span></li>
+            <li><a href="food.html">フード</a></li>
           </ul>
         </div>
 
